@@ -1,7 +1,7 @@
-# | UNA | TFI2026 - Aguilar Leila 
+# TFI2026 - Aguilar Leila 
 Presentación de proyecto para el TFI
 
-## [Acceso a la web](https://laguilar6.github.io/SCD2026_AguilarLeila_segundoParcial/)
+## [Acceso a la web](https://laguilar6.github.io/TFI2026_Aguilar/)
 
 ### Autora
 
